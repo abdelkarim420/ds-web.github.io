@@ -1,0 +1,235 @@
+/* Import de la police */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1a1a2e;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Header fixe */
+header {
+    background-color: #16213e;
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #0f3460;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e94560;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Navigation avec Flexbox */
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+nav ul li a {
+    color: #a0a0a0;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: block;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+    background-color: #0f3460;
+}
+
+nav ul li a.active {
+    background-color: #e94560;
+    color: #ffffff;
+}
+
+main {
+    padding-top: 140px;
+    min-height: calc(100vh - 60px);
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* En-tête de page */
+.page-header {
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+
+.page-header p {
+    color: #a0a0a0;
+    font-size: 1rem;
+}
+
+/* Timeline avec position relative pour la ligne verticale */
+.timeline {
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+/* Ligne verticale créée avec ::before */
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 3px;
+    height: 100%;
+    background-color: #e94560;
+}
+
+/* Élément de la timeline avec Flexbox */
+.timeline-item {
+    display: flex;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+/* Alterner la direction avec nth-child */
+.timeline-item:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+/* Point sur la timeline avec ::after */
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 1.5rem;
+    transform: translateX(-50%);
+    width: 15px;
+    height: 15px;
+    background-color: #e94560;
+    border-radius: 50%;
+    border: 3px solid #1a1a2e;
+}
+
+.timeline-date {
+    flex: 1;
+    text-align: center;
+    padding: 1rem;
+    font-weight: 600;
+    color: #e94560;
+    font-size: 1rem;
+}
+
+.timeline-content {
+    flex: 1;
+    background-color: #16213e;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #0f3460;
+}
+
+/* Styles pour la carte avec photo */
+.timeline-content.with-photo {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.content-text {
+    flex: 1;
+}
+
+.content-photo {
+    flex-shrink: 0;
+}
+
+/* Photo du diplôme */
+.diploma-photo {
+    width: 170px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #e94560;
+    box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+}
+
+.timeline-content h3 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.timeline-content .institution {
+    color: #e94560;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-content p {
+    color: #a0a0a0;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #16213e;
+    text-align: center;
+    padding: 1.5rem;
+    color: #a0a0a0;
+    margin-top: 3rem;
+    border-top: 2px solid #0f3460;
+}
+
+/* Responsive : adaptation pour les écrans mobiles */
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 20px;
+    }
+    
+    .timeline-item,
+    .timeline-item:nth-child(odd) {
+        flex-direction: column;
+        padding-left: 50px;
+    }
+    
+    .timeline-item::after {
+        left: 20px;
+    }
+    
+    .timeline-date {
+        text-align: left;
+        padding: 0.5rem 0;
+    }
+    
+    /* Photo en mode mobile */
+    .timeline-content.with-photo {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .diploma-photo {
+        width: 150px;
+        height: 195px;
+        margin-top: 1rem;
+    }
+}

@@ -1,0 +1,226 @@
+/* Import de la police Poppins depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset CSS : supprime les marges par défaut du navigateur */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général du body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1a1a2e;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Header fixe en haut de la page */
+header {
+    background-color: #16213e;
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #0f3460;
+}
+
+/* Logo du site */
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e94560;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Menu de navigation avec Flexbox */
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+/* Liens du menu */
+nav ul li a {
+    color: #a0a0a0;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: block;
+}
+
+/* Effet au survol des liens */
+nav ul li a:hover {
+    color: #ffffff;
+    background-color: #0f3460;
+}
+
+/* Lien actif (page actuelle) */
+nav ul li a.active {
+    background-color: #e94560;
+    color: #ffffff;
+}
+
+/* Contenu principal */
+main {
+    padding-top: 140px;
+    min-height: calc(100vh - 60px);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* Section hero (accueil) */
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #a0a0a0;
+    margin-bottom: 2rem;
+}
+
+/* Carte biographie */
+.bio {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #16213e;
+    padding: 2.5rem;
+    border-radius: 12px;
+    border: 1px solid #0f3460;
+}
+
+/* Conteneur avec photo et texte côte à côte */
+.bio-container {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+/* Section photo */
+.photo-section {
+    flex-shrink: 0;
+}
+
+/* Photo de profil */
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid #e94560;
+    box-shadow: 0 4px 15px rgba(233, 69, 96, 0.3);
+}
+
+/* Section texte */
+.text-section {
+    flex: 1;
+    text-align: left;
+}
+
+.bio h2 {
+    color: #e94560;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.bio p {
+    line-height: 1.8;
+    font-size: 1rem;
+    color: #d0d0d0;
+}
+
+/* Section réseaux sociaux */
+.social-links {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.social-links h3 {
+    margin-bottom: 2rem;
+    font-size: 1.3rem;
+    color: #ffffff;
+}
+
+/* Boutons sociaux avec Flexbox */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    min-width: 120px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet au survol des boutons sociaux */
+.social-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Couleurs des réseaux sociaux */
+.social-btn.facebook { background-color: #1877f2; }
+.social-btn.linkedin { background-color: #0077b5; }
+.social-btn.github { background-color: #333333; }
+.social-btn.twitter { background-color: #1da1f2; }
+
+/* Pied de page */
+footer {
+    background-color: #16213e;
+    text-align: center;
+    padding: 1.5rem;
+    color: #a0a0a0;
+    margin-top: 3rem;
+    border-top: 2px solid #0f3460;
+}
+
+/* Responsive : pour les petits écrans */
+@media (max-width: 768px) {
+    .bio-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .text-section {
+        text-align: center;
+    }
+    
+    .profile-photo {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+}

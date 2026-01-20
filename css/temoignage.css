@@ -1,0 +1,192 @@
+/* Import de la police */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1a1a2e;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Header fixe */
+header {
+    background-color: #16213e;
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #0f3460;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e94560;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Navigation avec Flexbox */
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+nav ul li a {
+    color: #a0a0a0;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: block;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+    background-color: #0f3460;
+}
+
+nav ul li a.active {
+    background-color: #e94560;
+    color: #ffffff;
+}
+
+main {
+    padding-top: 140px;
+    min-height: calc(100vh - 60px);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.page-header {
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+
+.page-header p {
+    color: #a0a0a0;
+    font-size: 1rem;
+}
+
+.testimonial-container {
+    padding-bottom: 2rem;
+}
+
+/* Citation principale */
+.testimonial-main {
+    background-color: #16213e;
+    padding: 2.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: center;
+    border: 1px solid #0f3460;
+}
+
+.quote-icon {
+    font-size: 3.5rem;
+    color: #e94560;
+    line-height: 1;
+    opacity: 0.6;
+}
+
+.testimonial-main blockquote {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #d0d0d0;
+    font-style: italic;
+    margin-top: 1rem;
+}
+
+/* Grille responsive */
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.testimonial-card {
+    background-color: #16213e;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #0f3460;
+}
+
+.testimonial-card h3 {
+    color: #ffffff;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.testimonial-card p {
+    color: #a0a0a0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Section conclusion avec fond coloré */
+.conclusion {
+    background-color: #e94560;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.conclusion h2 {
+    color: #ffffff;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.conclusion p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Étoiles avec Flexbox */
+.rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.rating span {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.stars {
+    font-size: 1.5rem;
+}
+
+footer {
+    background-color: #16213e;
+    text-align: center;
+    padding: 1.5rem;
+    color: #a0a0a0;
+    margin-top: 3rem;
+    border-top: 2px solid #0f3460;
+}
